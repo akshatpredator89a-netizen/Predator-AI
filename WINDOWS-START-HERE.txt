@@ -1,0 +1,17 @@
+PREDATOR AI ULTIMATE - WINDOWS QUICK START
+
+1. Install Node.js 20+ from https://nodejs.org/
+2. Put this whole PREDATOR-AI-ULTIMATE folder somewhere on your PC.
+3. Double-click START-PREDATOR.bat.
+4. The launcher will install dependencies the first time.
+5. It will create/open .env if needed.
+6. Put your NEW OpenAI API key in .env:
+   OPENAI_API_KEY=YOUR_NEW_KEY
+7. Save .env and return to the launcher.
+8. Your browser will open at:
+   http://localhost:3000
+
+IMPORTANT:
+- Do not put your API key in public/ files.
+- Do not share your .env file.
+- The API key previously pasted in chat should be revoked/rotated.
